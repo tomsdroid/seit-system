@@ -1,0 +1,31 @@
+{
+  "name": "seit-dashboard",
+  "version": "1.0.0",
+  "description": "Dashboard S.E.I.T System",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tomsdroid/seit-system.git"
+  },
+  "keywords": [
+    "dashboard",
+    "broadcast",
+    "bot"
+  ],
+  "author": "tomsdroid",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/tomsdroid/seit-system/issues"
+  },
+  "homepage": "https://github.com/tomsdroid/seit-system#readme",
+  "dependencies": {
+    "axios": "^1.13.2",
+    "dotenv": "^17.2.3",
+    "ejs": "^3.1.10",
+    "express": "^5.2.1",
+    "ioredis": "^5.9.0"
+  }
+}
